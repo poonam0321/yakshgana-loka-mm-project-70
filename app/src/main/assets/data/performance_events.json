@@ -1,0 +1,42 @@
+{
+  "performance_events": [
+    {
+      "id": "event_001",
+      "mela_id": "mela_001",
+      "mela_name": "Idagunji Mahaganapathi Yakshagana Mandali",
+      "venue_name": "Sri Mahaganapathi Temple Grounds",
+      "address": "Idagunji, Kumta Taluk",
+      "district": "Uttara Kannada",
+      "event_date": "2025-11-14",
+      "start_time": "9:00 PM",
+      "end_time": "5:00 AM",
+      "main_story": "Kurukshetra",
+      "artist_ids": ["artist_001", "artist_002"],
+      "entry_free": true,
+      "ticket_price_inr": 0,
+      "latitude": 14.4298,
+      "longitude": 74.4107,
+      "poster_image_url": "https://storage.googleapis.com/yakshagana-loka/events/event_001/poster.jpg",
+      "special_notes": "Annual temple festival performance. All-night show."
+    },
+    {
+      "id": "event_002",
+      "mela_id": "mela_002",
+      "mela_name": "Kateel Durgaparameshwari Yakshagana Mela",
+      "venue_name": "Kateel Temple Open Stage",
+      "address": "Kateel, Mangaluru",
+      "district": "Dakshina Kannada",
+      "event_date": "2025-11-14",
+      "start_time": "8:00 PM",
+      "end_time": "4:00 AM",
+      "main_story": "Pattabhisheka",
+      "artist_ids": ["artist_002"],
+      "entry_free": true,
+      "ticket_price_inr": 0,
+      "latitude": 13.0102,
+      "longitude": 74.9936,
+      "poster_image_url": "https://storage.googleapis.com/yakshagana-loka/events/event_002/poster.jpg",
+      "special_notes": ""
+    }
+  ]
+}

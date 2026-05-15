@@ -1,0 +1,49 @@
+{
+  "audio_clips": [
+    {
+      "id": "clip_001",
+      "title_english": "Karna's Farewell Dialogue",
+      "title_kannada": "ಕರ್ಣನ ವಿದಾಯ ಸಂಭಾಷಣೆ",
+      "artist_name": "Keremane Shivarama Hegde",
+      "artist_id": "artist_001",
+      "category": "Famous Dialogues",
+      "prasanga": "Karna Parva",
+      "duration_seconds": 187,
+      "audio_url": "https://storage.googleapis.com/yakshagana-loka/audio/clip_001.mp3",
+      "thumbnail_url": "https://storage.googleapis.com/yakshagana-loka/audio/clip_001_thumb.jpg",
+      "transcript_kannada": "ಸಾರಥಿ, ನನ್ನ ಬಿಲ್ಲು ತಾ...",
+      "transcript_english": "O charioteer, bring me my bow. Let the world witness Karna's final act of valour on this sacred battlefield of Kurukshetra.",
+      "tags": ["Karna", "Kurukshetra", "Dialogue", "Tenkutittu"]
+    },
+    {
+      "id": "clip_002",
+      "title_english": "Bhagavata Opening Invocation",
+      "title_kannada": "ಭಾಗವತರ ಪ್ರಾರಂಭ ಮಂಗಲ",
+      "artist_name": "Keremane Shivarama Hegde",
+      "artist_id": "artist_001",
+      "category": "Aata Bhagavata Renditions",
+      "prasanga": "Generic Opening",
+      "duration_seconds": 243,
+      "audio_url": "https://storage.googleapis.com/yakshagana-loka/audio/clip_002.mp3",
+      "thumbnail_url": "https://storage.googleapis.com/yakshagana-loka/audio/clip_002_thumb.jpg",
+      "transcript_kannada": "ಗಣಪತಿಯನು ನಮಿಸಿ ಪ್ರಾರಂಭಿಸುವೆ...",
+      "transcript_english": "I bow to Lord Ganesha and begin this sacred performance dedicated to the glory of the divine.",
+      "tags": ["Invocation", "Bhagavata", "Classical", "Opening"]
+    },
+    {
+      "id": "clip_003",
+      "title_english": "Duryodhana's War Declaration",
+      "title_kannada": "ದುರ್ಯೋಧನನ ಯುದ್ಧ ಘೋಷಣೆ",
+      "artist_name": "Chittani Ramachandra Hegde",
+      "artist_id": "artist_002",
+      "category": "Famous Dialogues",
+      "prasanga": "Kurukshetra",
+      "duration_seconds": 134,
+      "audio_url": "https://storage.googleapis.com/yakshagana-loka/audio/clip_003.mp3",
+      "thumbnail_url": "https://storage.googleapis.com/yakshagana-loka/audio/clip_003_thumb.jpg",
+      "transcript_kannada": "ಪಾಂಡವರಿಗೆ ಸೂಚ್ಯವಾದ ಭೂಮಿಯನ್ನು ನಾನು ಕೊಡಲಾರೆ...",
+      "transcript_english": "Not even a needlepoint of land shall I yield to the Pandavas! This is my solemn oath before the court of Hastinapura.",
+      "tags": ["Duryodhana", "War", "Dialogue", "Kurukshetra"]
+    }
+  ]
+}

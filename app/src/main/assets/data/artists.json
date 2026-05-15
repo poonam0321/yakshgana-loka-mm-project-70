@@ -1,0 +1,40 @@
+{
+  "artists": [
+    {
+      "id": "artist_001",
+      "name_kannada": "ಕೆರೆಮನೆ ಶಿವರಾಮ ಹೆಗಡೆ",
+      "name_english": "Keremane Shivarama Hegde",
+      "specialization": "Bhagavata",
+      "district": "Uttara Kannada",
+      "years_active": 42,
+      "is_legendary": true,
+      "profile_image_url": "https://storage.googleapis.com/yakshagana-loka/artists/artist_001/profile.jpg",
+      "bio_english": "A living legend of Yakshagana, renowned for his powerful voice and mastery over classical ragas in the Tenkutittu style.",
+      "bio_kannada": "ತೆಂಕುತಿಟ್ಟು ಶೈಲಿಯ ಶ್ರೇಷ್ಠ ಭಾಗವತರು.",
+      "mela_id": "mela_001",
+      "vesha_ids": ["vesha_001", "vesha_002", "vesha_003"],
+      "social_links": {
+        "youtube": "https://youtube.com/@keremane",
+        "instagram": ""
+      }
+    },
+    {
+      "id": "artist_002",
+      "name_kannada": "ಚಿಟ್ಟಾಣಿ ರಾಮಚಂದ್ರ ಹೆಗಡೆ",
+      "name_english": "Chittani Ramachandra Hegde",
+      "specialization": "Hasyagararu",
+      "district": "Uttara Kannada",
+      "years_active": 38,
+      "is_legendary": true,
+      "profile_image_url": "https://storage.googleapis.com/yakshagana-loka/artists/artist_002/profile.jpg",
+      "bio_english": "The undisputed king of Yakshagana comedy, celebrated for his improvisational wit and beloved Hasyada Veshas.",
+      "bio_kannada": "ಯಕ್ಷಗಾನದ ಹಾಸ್ಯ ಪ್ರಪಂಚದ ಅನಭಿಷಿಕ್ತ ದೊರೆ.",
+      "mela_id": "mela_002",
+      "vesha_ids": ["vesha_004", "vesha_005"],
+      "social_links": {
+        "youtube": "",
+        "instagram": ""
+      }
+    }
+  ]
+}

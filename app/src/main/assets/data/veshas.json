@@ -1,0 +1,68 @@
+{
+  "veshas": [
+    {
+      "id": "vesha_001",
+      "artist_id": "artist_001",
+      "role_name_english": "Krishna",
+      "role_name_kannada": "ಕೃಷ್ಣ",
+      "character_type": "Divine",
+      "prasanga": "Kurukshetra",
+      "costume_description": "Peacock-feathered crown, blue body paint, golden ornaments, silk dhoti in yellow",
+      "images": [
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_001/img1.jpg",
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_001/img2.jpg",
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_001/img3.jpg"
+      ]
+    },
+    {
+      "id": "vesha_002",
+      "artist_id": "artist_001",
+      "role_name_english": "Rama",
+      "role_name_kannada": "ರಾಮ",
+      "character_type": "Divine",
+      "prasanga": "Pattabhisheka",
+      "costume_description": "White and green silk attire, golden crown, bow and arrow, serene expression makeup",
+      "images": [
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_002/img1.jpg",
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_002/img2.jpg"
+      ]
+    },
+    {
+      "id": "vesha_003",
+      "artist_id": "artist_001",
+      "role_name_english": "Karna",
+      "role_name_kannada": "ಕರ್ಣ",
+      "character_type": "Human",
+      "prasanga": "Karna Parva",
+      "costume_description": "Regal warrior attire in crimson and gold, earring ornaments signifying his divine origin",
+      "images": [
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_003/img1.jpg"
+      ]
+    },
+    {
+      "id": "vesha_004",
+      "artist_id": "artist_002",
+      "role_name_english": "Duryodhana",
+      "role_name_kannada": "ದುರ್ಯೋಧನ",
+      "character_type": "Human",
+      "prasanga": "Kurukshetra",
+      "costume_description": "Dark green and red attire, menacing makeup with sharp brow lines, heavy crown",
+      "images": [
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_004/img1.jpg",
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_004/img2.jpg"
+      ]
+    },
+    {
+      "id": "vesha_005",
+      "artist_id": "artist_002",
+      "role_name_english": "Holiya Gonda (Comedy Role)",
+      "role_name_kannada": "ಹೊಲಿಯ ಗೊಂಡ",
+      "character_type": "Human",
+      "prasanga": "Various",
+      "costume_description": "Simple rural attire, exaggerated comic makeup, oversized props for comedic effect",
+      "images": [
+        "https://storage.googleapis.com/yakshagana-loka/veshas/vesha_005/img1.jpg"
+      ]
+    }
+  ]
+}

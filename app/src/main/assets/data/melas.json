@@ -1,0 +1,36 @@
+{
+  "melas": [
+    {
+      "id": "mela_001",
+      "name": "Idagunji Mahaganapathi Yakshagana Mandali",
+      "district": "Uttara Kannada",
+      "founded_year": 1928,
+      "style": "Tenkutittu",
+      "manager_name": "Prakash Hegde",
+      "contact_phone": "+91-94480-XXXXX",
+      "contact_email": "idagunji.mela@yakshaganaloka.in",
+      "home_base": "Idagunji, Kumta Taluk",
+      "latitude": 14.4298,
+      "longitude": 74.4107,
+      "logo_url": "https://storage.googleapis.com/yakshagana-loka/melas/mela_001/logo.png",
+      "description": "One of the oldest and most respected Melas in coastal Karnataka, known for its disciplined training tradition.",
+      "artist_ids": ["artist_001"]
+    },
+    {
+      "id": "mela_002",
+      "name": "Kateel Durgaparameshwari Yakshagana Mela",
+      "district": "Dakshina Kannada",
+      "founded_year": 1952,
+      "style": "Tenkutittu",
+      "manager_name": "Suresh Poojary",
+      "contact_phone": "+91-98860-XXXXX",
+      "contact_email": "kateel.mela@yakshaganaloka.in",
+      "home_base": "Kateel, Mangaluru",
+      "latitude": 13.0102,
+      "longitude": 74.9936,
+      "logo_url": "https://storage.googleapis.com/yakshagana-loka/melas/mela_002/logo.png",
+      "description": "A Mela deeply connected to the Kateel Durgaparameshwari temple, performing exclusively for devotional events.",
+      "artist_ids": ["artist_002"]
+    }
+  ]
+}
